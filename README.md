@@ -1,9 +1,9 @@
-# 💊 Implementasi Algoritma K-Means Untuk Segmentasi Produk Farmasi
+#  Implementasi Algoritma K-Means Untuk Segmentasi Produk Farmasi
 ## Dengan Uji Validitas Cluster (Silhouette Score & Davies-Bouldin Index)
 
 ---
 
-## 📁 Struktur Folder Proyek
+## Struktur Folder Proyek
 
 ```
 kmeans_farmasi/
@@ -100,9 +100,9 @@ Atau: **File → Open Folder** → pilih folder `kmeans_farmasi`
 1. Klik file `.ipynb` di panel kiri Explorer
 2. Klik **"Select Kernel"** di pojok kanan atas notebook
 3. Pilih **"Python (kmeans_farmasi)"**
-4. Jalankan setiap cell secara berurutan dengan tombol ▶️ atau `Shift+Enter`
+4. Jalankan setiap cell secara berurutan dengan tombol atau `Shift+Enter`
 
-> ⚠️ **Penting:** Jalankan notebook secara berurutan FASE 1 → 2 → 3 → 4 → 5 karena setiap fase menyimpan output yang dipakai fase berikutnya.
+> **Penting:** Jalankan notebook secara berurutan FASE 1 → 2 → 3 → 4 → 5 karena setiap fase menyimpan output yang dipakai fase berikutnya.
 
 ---
 
